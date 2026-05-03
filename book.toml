@@ -1,0 +1,10 @@
+[book]
+authors = ["Rust Myanmar Community"]
+language = "my"
+multilingual = false
+src = "src"
+title = "Rust Programming Language - Myanmar Edition"
+
+[output.html]
+default-theme = "rust"
+preferred-dark-theme = "ayu"
